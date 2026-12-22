@@ -187,7 +187,6 @@
       const ime = (contactForm.ime?.value || '').trim();
       const firma = (contactForm.firma?.value || '').trim();
       const email = (contactForm.email?.value || '').trim();
-      const telefon = (contactForm.telefon?.value || '').trim();
       const poruka = (contactForm.poruka?.value || '').trim();
 
       if (!ime || !firma || !email || !poruka) {
@@ -209,9 +208,8 @@
       const mailtoBody = encodeURIComponent(
         'Ime i prezime: ' + ime + '\n' +
         'Firma / Sektor: ' + firma + '\n' +
-        'Email: ' + email + '\n' +
-        (telefon ? 'Telefon: ' + telefon + '\n' : '') +
-        '\nPoruka:\n' + poruka
+        'Email: ' + email + '\n\n' +
+        'Poruka:\n' + poruka
       );
       const mailtoHref = 'mailto:info@digitalsecurity.me?subject=' + mailtoSubject + '&body=' + mailtoBody;
 
@@ -237,7 +235,7 @@
             'info',
             'Upit je spreman za slanje. Na statičkom preview linku možete poslati poruku direktno putem e-mail klijenta: <a href="' +
               mailtoHref +
-              '">Pošalji na info@digitalsecurity.me</a> ili pozvati <a href="tel:+38269636333">+382 69 636 333</a>.'
+              '">Pošalji na info@digitalsecurity.me</a>.'
           );
         }
       } catch (_err) {
@@ -245,7 +243,7 @@
           'info',
           'Pošaljite upit direktno putem e-maila: <a href="' +
             mailtoHref +
-            '">info@digitalsecurity.me</a> ili nas pozovite na <a href="tel:+38269636333">+382 69 636 333</a>.'
+            '">info@digitalsecurity.me</a>.'
         );
       } finally {
         if (submitBtn) {

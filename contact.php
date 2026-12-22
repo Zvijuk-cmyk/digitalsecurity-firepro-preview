@@ -23,13 +23,11 @@ if (!empty($_POST['website'] ?? '')) {
 $ime     = trim((string)($_POST['ime'] ?? ''));
 $firma   = trim((string)($_POST['firma'] ?? ''));
 $email   = trim((string)($_POST['email'] ?? ''));
-$telefon = trim((string)($_POST['telefon'] ?? ''));
 $poruka  = trim((string)($_POST['poruka'] ?? ''));
 
 // Prevent header injection in single-line fields
 $ime     = preg_replace('/[\r\n]+/', ' ', $ime);
 $firma   = preg_replace('/[\r\n]+/', ' ', $firma);
-$telefon = preg_replace('/[\r\n]+/', ' ', $telefon);
 
 if ($ime === '' || $firma === '' || $email === '' || $poruka === '') {
     http_response_code(400);
@@ -58,9 +56,6 @@ $body .= "--------------------------------------------------\n";
 $body .= "Ime i prezime: {$ime}\n";
 $body .= "Firma / Sektor: {$firma}\n";
 $body .= "E-mail: {$email}\n";
-if ($telefon !== '') {
-    $body .= "Telefon: {$telefon}\n";
-}
 $body .= "--------------------------------------------------\n\n";
 $body .= "Poruka:\n{$poruka}\n";
 
