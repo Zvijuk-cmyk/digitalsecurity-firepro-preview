@@ -235,7 +235,7 @@
             'info',
             'Upit je spreman za slanje. Na statičkom preview linku možete poslati poruku direktno putem e-mail klijenta: <a href="' +
               mailtoHref +
-              '">Pošalji na info@digitalsecurity.me</a>.'
+              '">Pošalji na info@digitalsecurity.me</a> ili pozvati <a href="tel:+38220601460">+382 20 601 460</a>.'
           );
         }
       } catch (_err) {
@@ -243,7 +243,7 @@
           'info',
           'Pošaljite upit direktno putem e-maila: <a href="' +
             mailtoHref +
-            '">info@digitalsecurity.me</a>.'
+            '">info@digitalsecurity.me</a> ili nas pozovite na <a href="tel:+38220601460">+382 20 601 460</a>.'
         );
       } finally {
         if (submitBtn) {

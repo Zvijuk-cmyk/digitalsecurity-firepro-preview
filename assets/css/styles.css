@@ -1168,6 +1168,54 @@ textarea {
   font-weight: 600;
 }
 
+.address-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.address-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  color: var(--text-primary);
+  font-weight: 500;
+  transition: color var(--transition);
+}
+
+.address-link svg {
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.address-link:hover {
+  color: var(--accent);
+}
+
+.map-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.map-links a {
+  color: var(--text-secondary);
+  border-bottom: 1px solid transparent;
+  transition: color var(--transition), border-color var(--transition);
+}
+
+.map-links a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
 .form-title {
   margin: 0 0 6px;
   font-family: var(--font-display);
@@ -1465,6 +1513,15 @@ textarea {
 
   .detail-row dd {
     text-align: left;
+  }
+
+  .address-cell {
+    align-items: flex-start;
+  }
+
+  .address-link,
+  .map-links {
+    justify-content: flex-start;
   }
 }
 
