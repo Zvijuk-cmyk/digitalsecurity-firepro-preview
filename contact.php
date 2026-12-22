@@ -48,7 +48,7 @@ if (mb_strlen($poruka, 'UTF-8') > 3000) {
 }
 
 $to      = 'info@digitalsecurity.me';
-$from    = 'noreply@digitalsecurity.me';
+$from    = 'info@digitalsecurity.me';
 $subject = '=?UTF-8?B?' . base64_encode('Novi FirePro upit sa sajta — ' . $firma) . '?=';
 
 $body  = "Novi upit putem web sajta digitalsecurity.me:\n";
@@ -65,7 +65,7 @@ $headers .= "From: FirePro Crna Gora <{$from}>\r\n";
 $headers .= "Reply-To: {$ime} <{$email}>\r\n";
 $headers .= "X-Mailer: PHP/" . phpversion() . "\r\n";
 
-$sent = @mail($to, $subject, $body, $headers);
+$sent = @mail($to, $subject, $body, $headers, "-f {$from}");
 
 if ($sent) {
     echo json_encode(['ok' => true]);

@@ -1,11 +1,13 @@
 # FirePro® Crna Gora — Digital Security d.o.o.
-# HostGator Apache configuration (HTTPS, Compression, Caching, Security)
+# HostGator Apache configuration (HTTPS, AutoSSL-safe, Compression, Caching, Security)
 
 Options -Indexes
+DirectoryIndex index.html index.php
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
-  # Force HTTPS (uncomment if not already enforced in HostGator cPanel)
+  # Keep cPanel AutoSSL / Let's Encrypt verification accessible over HTTP
+  RewriteCond %{REQUEST_URI} !^/\.well-known/
   RewriteCond %{HTTPS} !=on
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 </IfModule>
@@ -29,3 +31,10 @@ Options -Indexes
   Header always set X-Frame-Options "SAMEORIGIN"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
 </IfModule>
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php82” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php82___lsphp .php .php8 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit
