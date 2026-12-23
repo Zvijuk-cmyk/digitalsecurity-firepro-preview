@@ -1525,8 +1525,32 @@ textarea {
     padding: 56px 0;
   }
 
-  .brand-distributor span {
+  .header-inner {
+    height: 66px;
+    gap: 10px;
+  }
+
+  .brand-logo {
+    height: 24px;
+  }
+
+  .brand-divider,
+  .brand-distributor {
     display: none;
+  }
+
+  .header-actions {
+    gap: 8px;
+  }
+
+  .lang-btn {
+    padding: 4px 7px;
+    font-size: 11px;
+  }
+
+  .menu-toggle {
+    width: 36px;
+    height: 36px;
   }
 
   #cta-header-ponuda {
