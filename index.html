@@ -14,10 +14,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/styles.css?v=3" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=4" />
 </head>
 <body>
-  <a class="skip-link" href="#glavni-sadrzaj">Preskoči na sadržaj</a>
+  <a class="skip-link" href="#glavni-sadrzaj" data-i18n="skip">Preskoči na sadržaj</a>
 
   <!-- Header / Sticky Navigation -->
   <header class="site-header" id="vrh">
@@ -27,26 +27,32 @@
         <span class="brand-divider" aria-hidden="true"></span>
         <span class="brand-distributor">
           <strong>Digital Security d.o.o.</strong>
-          <span>Crna Gora</span>
+          <span data-i18n="brand.country">Crna Gora</span>
         </span>
       </a>
 
       <nav class="main-nav" aria-label="Glavna navigacija">
-        <a class="nav-link" href="#prednosti">Prednosti</a>
-        <a class="nav-link" href="#tehnologija">Tehnologija</a>
-        <a class="nav-link" href="#primjena">Primjena</a>
-        <a class="nav-link" href="#princip-gasenja">Princip gašenja</a>
-        <a class="nav-link" href="#video">Video</a>
-        <a class="nav-link" href="#sertifikati">Sertifikati</a>
-        <a class="nav-link" href="#kontakt">Kontakt</a>
+        <a class="nav-link" href="#prednosti" data-i18n="nav.advantages">Prednosti</a>
+        <a class="nav-link" href="#tehnologija" data-i18n="nav.technology">Tehnologija</a>
+        <a class="nav-link" href="#primjena" data-i18n="nav.applications">Primjena</a>
+        <a class="nav-link" href="#princip-gasenja" data-i18n="nav.principle">Princip gašenja</a>
+        <a class="nav-link" href="#video" data-i18n="nav.video">Video</a>
+        <a class="nav-link" href="#sertifikati" data-i18n="nav.certs">Sertifikati</a>
+        <a class="nav-link" href="#kontakt" data-i18n="nav.contact">Kontakt</a>
       </nav>
 
       <div class="header-actions">
         <a class="header-phone" href="tel:+38220601460" aria-label="Pozovite +382 20 601 460">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           <span>+382 20 601 460</span>
         </a>
-        <a class="btn btn-primary btn-sm" href="#kontakt" id="cta-header-ponuda">Zatražite ponudu</a>
+
+        <div class="lang-switch" role="group" aria-label="Izbor jezika / Language">
+          <button class="lang-btn is-active" type="button" data-lang="cnr" aria-pressed="true" id="lang-btn-cnr">ME</button>
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="false" id="lang-btn-en">ENG</button>
+        </div>
+
+        <a class="btn btn-primary btn-sm" href="#kontakt" id="cta-header-ponuda" data-i18n="nav.cta">Zatražite ponudu</a>
         <button
           class="menu-toggle"
           id="menu-toggle"
@@ -65,18 +71,18 @@
     <div class="mobile-drawer" id="mobile-drawer" hidden>
       <div class="container mobile-drawer-inner">
         <nav class="mobile-nav" aria-label="Mobilna navigacija">
-          <a class="mobile-nav-link" href="#prednosti">Prednosti</a>
-          <a class="mobile-nav-link" href="#tehnologija">Tehnologija</a>
-          <a class="mobile-nav-link" href="#primjena">Primjena</a>
-          <a class="mobile-nav-link" href="#princip-gasenja">Princip gašenja</a>
-          <a class="mobile-nav-link" href="#video">Video</a>
-          <a class="mobile-nav-link" href="#sertifikati">Sertifikati</a>
-          <a class="mobile-nav-link" href="#kontakt">Kontakt</a>
+          <a class="mobile-nav-link" href="#prednosti" data-i18n="nav.advantages">Prednosti</a>
+          <a class="mobile-nav-link" href="#tehnologija" data-i18n="nav.technology">Tehnologija</a>
+          <a class="mobile-nav-link" href="#primjena" data-i18n="nav.applications">Primjena</a>
+          <a class="mobile-nav-link" href="#princip-gasenja" data-i18n="nav.principle">Princip gašenja</a>
+          <a class="mobile-nav-link" href="#video" data-i18n="nav.video">Video</a>
+          <a class="mobile-nav-link" href="#sertifikati" data-i18n="nav.certs">Sertifikati</a>
+          <a class="mobile-nav-link" href="#kontakt" data-i18n="nav.contact">Kontakt</a>
         </nav>
         <div class="mobile-drawer-footer">
           <a class="mobile-phone" href="tel:+38220601460">Tel./Fax: +382 20 601 460</a>
           <a class="mobile-phone" href="mailto:info@digitalsecurity.me">E-mail: info@digitalsecurity.me</a>
-          <a class="btn btn-primary btn-block" href="#kontakt">Zatražite konsultaciju</a>
+          <a class="btn btn-primary btn-block" href="#kontakt" data-i18n="hero.ctaPrimary">Zatražite konsultaciju</a>
         </div>
       </div>
     </div>
@@ -90,15 +96,15 @@
           <div class="hero-copy">
             <div class="eyebrow-row">
               <span class="eyebrow-bar" aria-hidden="true"></span>
-              <p class="eyebrow">Ekskluzivni distributer za Crnu Goru — Digital Security d.o.o.</p>
+              <p class="eyebrow" data-i18n="hero.eyebrow">Ekskluzivni distributer za Crnu Goru — Digital Security d.o.o.</p>
             </div>
-            <h1 class="hero-title">Svemirska tehnologija za automatsko gašenje požara.</h1>
-            <p class="hero-lead">
+            <h1 class="hero-title" data-i18n="hero.title">Svemirska tehnologija za automatsko gašenje požara.</h1>
+            <p class="hero-lead" data-i18n-html="hero.lead">
               <strong>FirePro®</strong> je revolucionarna tehnologija kondenzovanog aerosola (<em>FPC</em>) preuzeta iz svemirskog programa. Pouzdano štiti ključna sredstva prestižnih korisnika u preko <strong>110 zemalja</strong> — bez oduzimanja kiseonika i bez oštećenja opreme.
             </p>
             <div class="hero-cta-row">
-              <a class="btn btn-primary" href="#kontakt" id="cta-hero-konsultacija">Zatražite konsultaciju</a>
-              <a class="btn btn-secondary" href="#tehnologija" id="cta-hero-tehnologija">Istražite tehnologiju</a>
+              <a class="btn btn-primary" href="#kontakt" id="cta-hero-konsultacija" data-i18n="hero.ctaPrimary">Zatražite konsultaciju</a>
+              <a class="btn btn-secondary" href="#tehnologija" id="cta-hero-tehnologija" data-i18n="hero.ctaSecondary">Istražite tehnologiju</a>
             </div>
           </div>
 
@@ -116,15 +122,15 @@
               <div class="showcase-specs">
                 <div class="spec-item">
                   <span class="spec-index">01</span>
-                  <span class="spec-label">Patentirana FPC smjesa</span>
+                  <span class="spec-label" data-i18n="hero.spec1">Patentirana FPC smjesa</span>
                 </div>
                 <div class="spec-item">
                   <span class="spec-index">02</span>
-                  <span class="spec-label">Bez boca pod pritiskom</span>
+                  <span class="spec-label" data-i18n="hero.spec2">Bez boca pod pritiskom</span>
                 </div>
                 <div class="spec-item">
                   <span class="spec-index">03</span>
-                  <span class="spec-label">15+ god. vijek trajanja</span>
+                  <span class="spec-label" data-i18n="hero.spec3">15+ god. vijek trajanja</span>
                 </div>
               </div>
             </div>
@@ -135,19 +141,19 @@
         <div class="metrics-bar" aria-label="Ključni pokazatelji FirePro sistema">
           <div class="metric-cell">
             <div class="metric-value">110+</div>
-            <div class="metric-desc">Zemalja širom svijeta</div>
+            <div class="metric-desc" data-i18n="metrics.m1">Zemalja širom svijeta</div>
           </div>
           <div class="metric-cell">
-            <div class="metric-value">15+ god.</div>
-            <div class="metric-desc">Komercijalne primjene</div>
+            <div class="metric-value" data-i18n="metrics.v2">15+ god.</div>
+            <div class="metric-desc" data-i18n="metrics.m2">Komercijalne primjene</div>
           </div>
           <div class="metric-cell">
             <div class="metric-value metric-value-accent">0%</div>
-            <div class="metric-desc">Oduzimanja kiseonika</div>
+            <div class="metric-desc" data-i18n="metrics.m3">Oduzimanja kiseonika</div>
           </div>
           <div class="metric-cell">
             <div class="metric-value">EU 2010</div>
-            <div class="metric-desc">Zamjena za zabranjeni Halon i FM-200</div>
+            <div class="metric-desc" data-i18n="metrics.m4">Zamjena za zabranjeni Halon i FM-200</div>
           </div>
         </div>
       </div>
@@ -158,10 +164,10 @@
       <div class="container">
         <div class="section-header-split">
           <div>
-            <p class="eyebrow eyebrow-accent">Ključne prednosti</p>
-            <h2 class="section-title">Zašto FirePro?</h2>
+            <p class="eyebrow eyebrow-accent" data-i18n="pillars.eyebrow">Ključne prednosti</p>
+            <h2 class="section-title" data-i18n="pillars.title">Zašto FirePro?</h2>
           </div>
-          <p class="section-intro">
+          <p class="section-intro" data-i18n="pillars.intro">
             Svake godine vatra uzrokuje gubitke ljudskih života i materijalne štete mjerene u milijardama. Modularne, unaprijed projektovane FirePro jedinice efikasno štite konvencionalne i specijalne objekte.
           </p>
         </div>
@@ -172,14 +178,14 @@
               <div class="icon-box" aria-hidden="true">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"/></svg>
               </div>
-              <h3 class="card-title">Ne oduzima kiseonik</h3>
-              <p class="card-text">
+              <h3 class="card-title" data-i18n="pillars.p1.title">Ne oduzima kiseonik</h3>
+              <p class="card-text" data-i18n="pillars.p1.text">
                 Potpuno bezbjedan za ljude u zaštićenom prostoru. Za razliku od CO₂ sistema koji guše plamen smanjenjem kiseonika ispod 15%, FirePro prekida hemijsku lančanu reakciju gorenja.
               </p>
             </div>
             <div class="pillar-meta">
-              <span class="meta-key">O₂ NIVO</span>
-              <span class="meta-val">20.9% Očuvano</span>
+              <span class="meta-key" data-i18n="pillars.p1.key">O₂ NIVO</span>
+              <span class="meta-val" data-i18n="pillars.p1.val">20.9% Očuvano</span>
             </div>
           </article>
 
@@ -188,8 +194,8 @@
               <div class="icon-box" aria-hidden="true">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
               </div>
-              <h3 class="card-title">Nije škodljiv za okolinu i čovjeka</h3>
-              <p class="card-text">
+              <h3 class="card-title" data-i18n="pillars.p2.title">Nije škodljiv za okolinu i čovjeka</h3>
+              <p class="card-text" data-i18n="pillars.p2.text">
                 Efikasna i ekološki čista zamjena za zabranjeni Halon i halokarbonske plinove (FM-200, FE-13, FE-25). Bez uticaja na ozonski omotač i bez efekta staklene bašte.
               </p>
             </div>
@@ -204,14 +210,14 @@
               <div class="icon-box" aria-hidden="true">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
               </div>
-              <h3 class="card-title">Bez štete po opremu i bez ostataka</h3>
-              <p class="card-text">
+              <h3 class="card-title" data-i18n="pillars.p3.title">Bez štete po opremu i bez ostataka</h3>
+              <p class="card-text" data-i18n="pillars.p3.text">
                 Ne izaziva koroziju niti termalni šok na osjetljivoj elektronici, serverima, elektro-ormarima ili industrijskim mašinama — omogućavajući brz povratak u rad bez skupog čišćenja.
               </p>
             </div>
             <div class="pillar-meta">
-              <span class="meta-key">KOROZIVNOST</span>
-              <span class="meta-val">Nema ostataka</span>
+              <span class="meta-key" data-i18n="pillars.p3.key">KOROZIVNOST</span>
+              <span class="meta-val" data-i18n="pillars.p3.val">Nema ostataka</span>
             </div>
           </article>
         </div>
@@ -223,15 +229,15 @@
       <div class="container">
         <div class="tech-grid">
           <div class="tech-copy">
-            <p class="eyebrow eyebrow-accent">Tehnologija kondenzovanog aerosola</p>
-            <h2 class="section-title">Šta je FirePro aerosol?</h2>
-            <p class="body-paragraph">
+            <p class="eyebrow eyebrow-accent" data-i18n="tech.eyebrow">Tehnologija kondenzovanog aerosola</p>
+            <h2 class="section-title" data-i18n="tech.title">Šta je FirePro aerosol?</h2>
+            <p class="body-paragraph" data-i18n-html="tech.p1">
               Aerosol čine čestice veličine od nekoliko mikrometara (<span class="mono-inline">10⁻⁶ m</span>) do nekoliko nanometara (<span class="mono-inline">10⁻⁹ m</span>), raspršene u vazduhu u obliku fine magle. Osnovni sastojak FirePro aerosola su prirodni kalijevi spojevi — patentirana čvrsta smjesa <span class="mono-inline">FirePro Compound (FPC)</span>.
             </p>
-            <p class="body-paragraph">
+            <p class="body-paragraph" data-i18n="tech.p2">
               Još u 15. vijeku kalijeve soli korišćene su u Njemačkoj kao efikasno sredstvo za gašenje. Sredinom 20. vijeka jedan od vodećih svjetskih instituta za svemirsku tehnologiju razvio je čvrstu materiju na bazi kalijevih soli koja se aktivacijom transformiše u brzo ekspandirajući aerosol za gašenje požara.
             </p>
-            <p class="body-paragraph">
+            <p class="body-paragraph" data-i18n-html="tech.p3">
               Od <strong>2010. godine u Evropskoj uniji zabranjena je upotreba svih halokarbonskih plinova</strong> u sistemima za gašenje, što kondenzovani aerosol čini jedinim dugoročno održivim, kompaktnim i ekonomičnim izborom bez cjevovoda i boca pod pritiskom.
             </p>
           </div>
@@ -239,44 +245,44 @@
           <div class="comparison-panel">
             <div class="comparison-header">
               <div>
-                <h3 class="comparison-title">FirePro FPC vs. Konvencionalni sistemi</h3>
-                <p class="comparison-sub">Izaberite sistem za direktno tehničko poređenje:</p>
+                <h3 class="comparison-title" data-i18n="comp.title">FirePro FPC vs. Konvencionalni sistemi</h3>
+                <p class="comparison-sub" data-i18n="comp.sub">Izaberite sistem za direktno tehničko poređenje:</p>
               </div>
               <div class="comparison-tabs" role="tablist" aria-label="Poređenje sa konvencionalnim sistemima">
                 <button class="comp-tab is-active" type="button" role="tab" aria-selected="true" data-compare="co2" id="tab-co2">CO₂</button>
-                <button class="comp-tab" type="button" role="tab" aria-selected="false" data-compare="voda" id="tab-voda">Voda</button>
+                <button class="comp-tab" type="button" role="tab" aria-selected="false" data-compare="voda" id="tab-voda" data-i18n="comp.tabWater">Voda</button>
                 <button class="comp-tab" type="button" role="tab" aria-selected="false" data-compare="halokarboni" id="tab-halo">FM-200</button>
               </div>
             </div>
 
             <div class="comparison-table" role="region" aria-live="polite" id="comparison-table">
               <div class="comp-row comp-row-head">
-                <span>Kriterijum</span>
+                <span data-i18n="comp.colCriteria">Kriterijum</span>
                 <span class="comp-col-fp">FirePro FPC</span>
                 <span class="comp-col-other" id="compare-col-label">CO₂ sistemi</span>
               </div>
               <div class="comp-row">
-                <span class="comp-metric">Bez cjevovoda i visokog pritiska</span>
-                <span class="comp-yes">Da ✓</span>
+                <span class="comp-metric" data-i18n="comp.r1">Bez cjevovoda i visokog pritiska</span>
+                <span class="comp-yes" data-i18n="comp.y1">Da ✓</span>
                 <span class="comp-other" data-field="pressure">Boce pod visokim pritiskom</span>
               </div>
               <div class="comp-row">
-                <span class="comp-metric">Očuvan nivo kiseonika (bezbjednost ljudi)</span>
+                <span class="comp-metric" data-i18n="comp.r2">Očuvan nivo kiseonika (bezbjednost ljudi)</span>
                 <span class="comp-yes">20.9% O₂ ✓</span>
                 <span class="comp-other" data-field="oxygen">Smanjuje O₂ ispod 15%</span>
               </div>
               <div class="comp-row">
-                <span class="comp-metric">Sigurnost za elektroniku i mašine</span>
-                <span class="comp-yes">Bez oštećenja ✓</span>
+                <span class="comp-metric" data-i18n="comp.r3">Sigurnost za elektroniku i mašine</span>
+                <span class="comp-yes" data-i18n="comp.y3">Bez oštećenja ✓</span>
                 <span class="comp-other" data-field="equipment">Rizik termalnog šoka</span>
               </div>
               <div class="comp-row">
-                <span class="comp-metric">Ugradnja, prostor i održavanje</span>
-                <span class="comp-yes">Modularno, 15+ god. ✓</span>
+                <span class="comp-metric" data-i18n="comp.r4">Ugradnja, prostor i održavanje</span>
+                <span class="comp-yes" data-i18n="comp.y4">Modularno, 15+ god. ✓</span>
                 <span class="comp-other" data-field="install">Teška infrastruktura i atesti</span>
               </div>
               <div class="comp-row">
-                <span class="comp-metric">Ekološka usklađenost (EU propisi)</span>
+                <span class="comp-metric" data-i18n="comp.r5">Ekološka usklađenost (EU propisi)</span>
                 <span class="comp-yes">ODP 0 / GWP 0 ✓</span>
                 <span class="comp-other" data-field="eco">Gas staklene bašte</span>
               </div>
@@ -291,10 +297,10 @@
       <div class="container">
         <div class="section-header-split">
           <div>
-            <p class="eyebrow eyebrow-accent">Sektori primjene</p>
-            <h2 class="section-title">Primjena u ključnim industrijama</h2>
+            <p class="eyebrow eyebrow-accent" data-i18n="sectors.eyebrow">Sektori primjene</p>
+            <h2 class="section-title" data-i18n="sectors.title">Primjena u ključnim industrijama</h2>
           </div>
-          <p class="section-intro">
+          <p class="section-intro" data-i18n="sectors.intro">
             Kompaktne i modularne FirePro jedinice projektuju se za prostore od pojedinačnih elektro-ormara do velikih mašinskih sala i industrijskih postrojenja.
           </p>
         </div>
@@ -303,56 +309,56 @@
           <article class="sector-card">
             <div class="sector-media">
               <img src="assets/img/sector-plovila.jpg" alt="Zaštita plovila — mašinski prostor jahte sa FirePro sistemom" width="960" height="720" loading="lazy" />
-              <span class="sector-tag">01 / POMORSTVO</span>
+              <span class="sector-tag" data-i18n="sectors.s1.tag">01 / POMORSTVO</span>
             </div>
             <div class="sector-content">
-              <h3 class="card-title">Zaštita plovila</h3>
-              <p class="card-text">
+              <h3 class="card-title" data-i18n="sectors.s1.title">Zaštita plovila</h3>
+              <p class="card-text" data-i18n="sectors.s1.text">
                 Mašinski prostori jahti, brodova, radnih plovila i marinskih instalacija uz vrhunske pomorske sertifikate (DNV, RINA, MCA, MED Wheelmark).
               </p>
-              <a class="sector-link" href="#kontakt" data-sector="Zaštita plovila">Zatražite procjenu →</a>
+              <a class="sector-link" href="#kontakt" data-sector-key="s1" data-sector="Zaštita plovila" data-i18n="sectors.cta">Zatražite procjenu →</a>
             </div>
           </article>
 
           <article class="sector-card">
             <div class="sector-media">
               <img src="assets/img/sector-elektronika.jpg" alt="Zaštita elektronike — server sala i elektro-ormari" width="960" height="720" loading="lazy" />
-              <span class="sector-tag">02 / IT &amp; ENERGETIKA</span>
+              <span class="sector-tag" data-i18n="sectors.s2.tag">02 / IT &amp; ENERGETIKA</span>
             </div>
             <div class="sector-content">
-              <h3 class="card-title">Zaštita elektronike</h3>
-              <p class="card-text">
+              <h3 class="card-title" data-i18n="sectors.s2.title">Zaštita elektronike</h3>
+              <p class="card-text" data-i18n="sectors.s2.text">
                 Server sale, data centri, elektro-ormari, trafo-stanice i telekomunikacioni čvorovi bez rizika od kratkog spoja ili korozije.
               </p>
-              <a class="sector-link" href="#kontakt" data-sector="Zaštita elektronike">Zatražite procjenu →</a>
+              <a class="sector-link" href="#kontakt" data-sector-key="s2" data-sector="Zaštita elektronike" data-i18n="sectors.cta">Zatražite procjenu →</a>
             </div>
           </article>
 
           <article class="sector-card">
             <div class="sector-media">
               <img src="assets/img/sector-transport.jpg" alt="Zaštita vozova, lokomotiva i transportnih sistema" width="960" height="720" loading="lazy" />
-              <span class="sector-tag">03 / TRANSPORT</span>
+              <span class="sector-tag" data-i18n="sectors.s3.tag">03 / TRANSPORT</span>
             </div>
             <div class="sector-content">
-              <h3 class="card-title">Vozovi i transport</h3>
-              <p class="card-text">
+              <h3 class="card-title" data-i18n="sectors.s3.title">Vozovi i transport</h3>
+              <p class="card-text" data-i18n="sectors.s3.text">
                 Lokomotive, motorni i baterijski prostori, autobusi, rudarska i specijalna vozila otporna na vibracije i ekstremne uslove.
               </p>
-              <a class="sector-link" href="#kontakt" data-sector="Vozovi i transport">Zatražite procjenu →</a>
+              <a class="sector-link" href="#kontakt" data-sector-key="s3" data-sector="Vozovi i transport" data-i18n="sectors.cta">Zatražite procjenu →</a>
             </div>
           </article>
 
           <article class="sector-card">
             <div class="sector-media">
               <img src="assets/img/sector-industrija.jpg" alt="Zaštita u industriji — proizvodni pogoni i energetska postrojenja" width="960" height="720" loading="lazy" />
-              <span class="sector-tag">04 / INDUSTRIJA</span>
+              <span class="sector-tag" data-i18n="sectors.s4.tag">04 / INDUSTRIJA</span>
             </div>
             <div class="sector-content">
-              <h3 class="card-title">Zaštita u industriji</h3>
-              <p class="card-text">
+              <h3 class="card-title" data-i18n="sectors.s4.title">Zaštita u industriji</h3>
+              <p class="card-text" data-i18n="sectors.s4.text">
                 Proizvodni pogoni, turbine, skladišta zapaljivih materijala, vjetroturbine i specijalno projektovani industrijski objekti.
               </p>
-              <a class="sector-link" href="#kontakt" data-sector="Zaštita u industriji">Zatražite procjenu →</a>
+              <a class="sector-link" href="#kontakt" data-sector-key="s4" data-sector="Zaštita u industriji" data-i18n="sectors.cta">Zatražite procjenu →</a>
             </div>
           </article>
         </div>
@@ -364,9 +370,9 @@
       <div class="container">
         <div class="dark-header">
           <div class="dark-header-copy">
-            <p class="eyebrow eyebrow-dark">Hemijski princip gašenja</p>
-            <h2 class="section-title section-title-dark">Prekid lančane reakcije kroz 4 faze</h2>
-            <p class="dark-lead">
+            <p class="eyebrow eyebrow-dark" data-i18n="phases.eyebrow">Hemijski princip gašenja</p>
+            <h2 class="section-title section-title-dark" data-i18n="phases.title">Prekid lančane reakcije kroz 4 faze</h2>
+            <p class="dark-lead" data-i18n-html="phases.lead">
               Za gorenje su potrebna četiri faktora: <strong>Kiseonik</strong>, <strong>Goriva materija</strong>, <strong>Izvor topline</strong> i <strong>Hemijska lančana reakcija</strong>. Umjesto gušenja ili hlađenja vodom, FirePro prekida hemijsku lančanu reakciju vezivanjem slobodnih radikala na molekularnom nivou.
             </p>
           </div>
@@ -374,19 +380,19 @@
           <div class="tetrahedron-strip" aria-label="Četiri faktora gorenja">
             <div class="tetra-item">
               <span class="tetra-num">01</span>
-              <span>Kiseonik</span>
+              <span data-i18n="phases.t1">Kiseonik</span>
             </div>
             <div class="tetra-item">
               <span class="tetra-num">02</span>
-              <span>Goriva materija</span>
+              <span data-i18n="phases.t2">Goriva materija</span>
             </div>
             <div class="tetra-item">
               <span class="tetra-num">03</span>
-              <span>Izvor topline</span>
+              <span data-i18n="phases.t3">Izvor topline</span>
             </div>
             <div class="tetra-item tetra-item-target">
               <span class="tetra-num">04</span>
-              <span>Lančana reakcija <em>← FirePro prekida</em></span>
+              <span data-i18n-html="phases.t4">Lančana reakcija <em>← FirePro prekida</em></span>
             </div>
           </div>
         </div>
@@ -394,44 +400,44 @@
         <div class="phases-grid" id="phases-grid">
           <article class="phase-card is-active" tabindex="0" data-phase="1">
             <div class="phase-top">
-              <span class="phase-index">01 / Faza 1</span>
+              <span class="phase-index" data-i18n="phases.f1.idx">01 / Faza 1</span>
               <span class="phase-formula">O, H, OH</span>
             </div>
-            <h3 class="phase-title">Nastanak požara</h3>
-            <p class="phase-text">
+            <h3 class="phase-title" data-i18n="phases.f1.title">Nastanak požara</h3>
+            <p class="phase-text" data-i18n="phases.f1.text">
               Kod tipičnog požara atomi i nestabilni slobodni radikali (O, H, OH) stupaju u hemijske reakcije uz prisustvo kiseonika, održavajući proces gorenja sve dok se ne iscrpi gorivo ili ne prekine reakcija.
             </p>
           </article>
 
           <article class="phase-card" tabindex="0" data-phase="2">
             <div class="phase-top">
-              <span class="phase-index">02 / Faza 2</span>
+              <span class="phase-index" data-i18n="phases.f2.idx">02 / Faza 2</span>
               <span class="phase-formula">K₂CO₃ · H₂O · N₂</span>
             </div>
-            <h3 class="phase-title">Aktivacija generatora</h3>
-            <p class="phase-text">
+            <h3 class="phase-title" data-i18n="phases.f2.title">Aktivacija generatora</h3>
+            <p class="phase-text" data-i18n="phases.f2.text">
               Prilikom aktivacije FirePro generatora aerosola, čvrsta patentirana FPC smjesa pretvara se u kondenzovani aerosol čiji sadržaj u većini čine kalijeve soli (K₂CO₃), uz H₂O, N₂ i CO₂.
             </p>
           </article>
 
           <article class="phase-card" tabindex="0" data-phase="3">
             <div class="phase-top">
-              <span class="phase-index">03 / Faza 3</span>
+              <span class="phase-index" data-i18n="phases.f3.idx">03 / Faza 3</span>
               <span class="phase-formula">10⁻⁶ m – 10⁻⁹ m</span>
             </div>
-            <h3 class="phase-title">3D raspršivanje aerosola</h3>
-            <p class="phase-text">
+            <h3 class="phase-title" data-i18n="phases.f3.title">3D raspršivanje aerosola</h3>
+            <p class="phase-text" data-i18n="phases.f3.text">
               Plinovita svojstva mikronskih 3D čestica olakšavaju i ubrzavaju ravnomjernu raspodjelu prostorom putem prirodnog strujanja. Visok odnos površine djelovanja i mase dramatično povećava efikasnost.
             </p>
           </article>
 
           <article class="phase-card" tabindex="0" data-phase="4">
             <div class="phase-top">
-              <span class="phase-index">04 / Faza 4</span>
+              <span class="phase-index" data-i18n="phases.f4.idx">04 / Faza 4</span>
               <span class="phase-formula">K* + OH → KOH</span>
             </div>
-            <h3 class="phase-title">Prekid gorenja</h3>
-            <p class="phase-text">
+            <h3 class="phase-title" data-i18n="phases.f4.title">Prekid gorenja</h3>
+            <p class="phase-text" data-i18n="phases.f4.text">
               U reakciji sa plamenom molekuli kalijevih soli K₂CO₃ oslobađaju kalijeve radikale (K*). Oni se vezuju za hidroksilne radikale stvarajući stabilan negorivi spoj (KOH) — gaseći požar bez oduzimanja kiseonika.
             </p>
           </article>
@@ -442,9 +448,9 @@
             <div class="phase-progress-fill" id="phase-progress-fill"></div>
           </div>
           <div class="phase-buttons">
-            <button class="btn-dark-step" type="button" id="phase-prev" aria-label="Prethodna faza">← Prethodna</button>
+            <button class="btn-dark-step" type="button" id="phase-prev" aria-label="Prethodna faza" data-i18n="phases.prev">← Prethodna</button>
             <span class="phase-counter" id="phase-counter">Faza 1 / 4</span>
-            <button class="btn-dark-step" type="button" id="phase-next" aria-label="Sljedeća faza">Sljedeća →</button>
+            <button class="btn-dark-step" type="button" id="phase-next" aria-label="Sljedeća faza" data-i18n="phases.next">Sljedeća →</button>
           </div>
         </div>
       </div>
@@ -455,10 +461,10 @@
       <div class="container">
         <div class="section-header-split">
           <div>
-            <p class="eyebrow eyebrow-accent">Video prezentacija</p>
-            <h2 class="section-title">FirePro® u praksi</h2>
+            <p class="eyebrow eyebrow-accent" data-i18n="video.eyebrow">Video prezentacija</p>
+            <h2 class="section-title" data-i18n="video.title">FirePro® u praksi</h2>
           </div>
-          <p class="section-intro">
+          <p class="section-intro" data-i18n="video.intro">
             Pogledajte 3D presjek FirePro generatora, načine aktivacije u elektro-ormarima i primjere zaštite kritične infrastrukture.
           </p>
         </div>
@@ -469,6 +475,7 @@
             <button
               class="video-trigger video-thumb-wide"
               type="button"
+              data-video-key="v1"
               data-video-src="assets/video/firepro-switchgear.mp4"
               data-video-poster="assets/video/firepro-switchgear-poster.jpg"
               data-video-title="Unutrašnjost FP-100SD generatora i transformacija FPC smjese"
@@ -484,15 +491,15 @@
                 loading="lazy"
               />
               <span class="video-scrim" aria-hidden="true"></span>
-              <span class="video-badge">01 / 3D PRESJEK</span>
+              <span class="video-badge" data-i18n="video.v1.tag">01 / 3D PRESJEK</span>
               <span class="video-duration">01:22</span>
               <span class="video-play-btn" aria-hidden="true">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
               </span>
             </button>
             <div class="video-card-body">
-              <h3 class="card-title">Unutrašnjost generatora i transformacija FPC smjese</h3>
-              <p class="card-text">
+              <h3 class="card-title" data-i18n="video.v1.title">Unutrašnjost generatora i transformacija FPC smjese</h3>
+              <p class="card-text" data-i18n="video.v1.text">
                 Detaljan 3D prikaz razvodnog postrojenja i mašinskog prostora: kako čvrsta patentirana FPC smjesa za nekoliko sekundi prelazi u efikasan aerosol kalijevih soli.
               </p>
             </div>
@@ -502,6 +509,7 @@
             <button
               class="video-trigger video-thumb-wide"
               type="button"
+              data-video-key="v2"
               data-video-src="assets/video/firepro-control-cabinet.mp4"
               data-video-poster="assets/video/firepro-control-cabinet-poster.jpg"
               data-video-title="Električna i termalna aktivacija u elektro-ormarima"
@@ -517,15 +525,15 @@
                 loading="lazy"
               />
               <span class="video-scrim" aria-hidden="true"></span>
-              <span class="video-badge">02 / KONFIGURACIJA</span>
+              <span class="video-badge" data-i18n="video.v2.tag">02 / KONFIGURACIJA</span>
               <span class="video-duration">00:47</span>
               <span class="video-play-btn" aria-hidden="true">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
               </span>
             </button>
             <div class="video-card-body">
-              <h3 class="card-title">Aktivacija i konfiguracija za kontrolne ormare</h3>
-              <p class="card-text">
+              <h3 class="card-title" data-i18n="video.v2.title">Aktivacija i konfiguracija za kontrolne ormare</h3>
+              <p class="card-text" data-i18n="video.v2.text">
                 Pregled električne aktivacije (SE serija), FirePro termalnog bulb aktivatora i modularnog raspona jedinica (od FP-12 do FP-500) za kompaktne prostore.
               </p>
             </div>
@@ -538,6 +546,7 @@
             <button
               class="video-trigger video-thumb-reel"
               type="button"
+              data-video-key="v3"
               data-video-src="assets/video/firepro-critical-assets.mp4"
               data-video-poster="assets/video/firepro-critical-assets-poster.jpg"
               data-video-title="Zaštita elektro-ormara i kontinuitet proizvodnje"
@@ -559,19 +568,21 @@
               </span>
             </button>
             <div class="video-reel-body">
-              <span class="eyebrow eyebrow-accent">03 / Kritična oprema</span>
-              <h3 class="card-title">Zaštita elektro-ormara i kontinuitet rada</h3>
-              <p class="card-text">
+              <span class="eyebrow eyebrow-accent" data-i18n="video.v3.tag">03 / Kritična oprema</span>
+              <h3 class="card-title" data-i18n="video.v3.title">Zaštita elektro-ormara i kontinuitet rada</h3>
+              <p class="card-text" data-i18n="video.v3.text">
                 Naizgled običan elektro-ormar često kontroliše čitavu proizvodnu liniju i napajanje objekta. FirePro štiti ključne komponente bez oštećenja i bez zastoja.
               </p>
               <button
                 class="video-text-cta"
                 type="button"
+                data-video-key="v3"
                 data-video-src="assets/video/firepro-critical-assets.mp4"
                 data-video-poster="assets/video/firepro-critical-assets-poster.jpg"
                 data-video-title="Zaštita elektro-ormara i kontinuitet proizvodnje"
                 data-video-tag="03 / KRITIČNA OPREMA"
                 data-video-aspect="4-5"
+                data-i18n="video.v3.cta"
               >
                 Pogledaj video (00:23) →
               </button>
@@ -582,6 +593,7 @@
             <button
               class="video-trigger video-thumb-reel"
               type="button"
+              data-video-key="v4"
               data-video-src="assets/video/firepro-why-firepro.mp4"
               data-video-poster="assets/video/firepro-why-firepro-poster.jpg"
               data-video-title="Zašto izabrati FirePro®?"
@@ -603,19 +615,21 @@
               </span>
             </button>
             <div class="video-reel-body">
-              <span class="eyebrow eyebrow-accent">04 / Zašto FirePro</span>
-              <h3 class="card-title">Čist, sertifikovan i održiv sistem gašenja</h3>
-              <p class="card-text">
+              <span class="eyebrow eyebrow-accent" data-i18n="video.v4.tag">04 / Zašto FirePro</span>
+              <h3 class="card-title" data-i18n="video.v4.title">Čist, sertifikovan i održiv sistem gašenja</h3>
+              <p class="card-text" data-i18n="video.v4.text">
                 Kratki pregled zašto je FirePro® izbor broj jedan za savremene bezbjednosne i ekološke standarde u preko 110 zemalja širom svijeta.
               </p>
               <button
                 class="video-text-cta"
                 type="button"
+                data-video-key="v4"
                 data-video-src="assets/video/firepro-why-firepro.mp4"
                 data-video-poster="assets/video/firepro-why-firepro-poster.jpg"
                 data-video-title="Zašto izabrati FirePro®?"
                 data-video-tag="04 / ZAŠTO FIREPRO"
                 data-video-aspect="9-16"
+                data-i18n="video.v4.cta"
               >
                 Pogledaj video (00:29) →
               </button>
@@ -630,10 +644,10 @@
       <div class="container">
         <div class="section-header-split">
           <div>
-            <p class="eyebrow eyebrow-accent">Verifikovan kvalitet</p>
-            <h2 class="section-title">Međunarodni sertifikati i standardi</h2>
+            <p class="eyebrow eyebrow-accent" data-i18n="certs.eyebrow">Verifikovan kvalitet</p>
+            <h2 class="section-title" data-i18n="certs.title">Međunarodni sertifikati i standardi</h2>
           </div>
-          <p class="section-intro">
+          <p class="section-intro" data-i18n="certs.intro">
             FirePro sistemi su testirani i sertifikovani u skladu sa najstrožim međunarodnim standardima i zahtjevima nadležnih svjetskih institucija.
           </p>
         </div>
@@ -661,7 +675,7 @@
             height="366"
             loading="lazy"
           />
-          <figcaption>Zvanična lista međunarodnih sertifikata, testova i nadležnih organa koji su sertifikovali FirePro® sisteme.</figcaption>
+          <figcaption data-i18n="certs.caption">Zvanična lista međunarodnih sertifikata, testova i nadležnih organa koji su sertifikovali FirePro® sisteme.</figcaption>
         </figure>
       </div>
     </section>
@@ -671,19 +685,19 @@
       <div class="container">
         <div class="contact-grid">
           <aside class="contact-card">
-            <p class="eyebrow eyebrow-accent">Kontakt</p>
-            <h2 class="contact-heading">Ekskluzivni distributer FirePro proizvoda za Crnu Goru</h2>
-            <p class="contact-sub">
+            <p class="eyebrow eyebrow-accent" data-i18n="contact.eyebrow">Kontakt</p>
+            <h2 class="contact-heading" data-i18n="contact.heading">Ekskluzivni distributer FirePro proizvoda za Crnu Goru</h2>
+            <p class="contact-sub" data-i18n="contact.sub">
               Kontaktirajte naš inženjerski tim u Podgorici za proračun sistema, tehničku dokumentaciju ili izlazak na teren.
             </p>
 
             <dl class="contact-details">
               <div class="detail-row">
-                <dt>Kompanija</dt>
+                <dt data-i18n="contact.companyLabel">Kompanija</dt>
                 <dd><strong>Digital Security d.o.o.</strong></dd>
               </div>
               <div class="detail-row">
-                <dt>Adresa</dt>
+                <dt data-i18n="contact.addressLabel">Adresa</dt>
                 <dd class="address-cell">
                   <a
                     class="address-link"
@@ -693,7 +707,7 @@
                     aria-label="Otvori adresu Ul. Marka Miljanova 30, Podgorica na mapi"
                   >
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-                    <span>Ul. Marka Miljanova 30, 81000 Podgorica, Crna Gora</span>
+                    <span data-i18n="contact.addressValue">Ul. Marka Miljanova 30, 81000 Podgorica, Crna Gora</span>
                   </a>
                   <span class="map-links" aria-label="Otvori lokaciju u aplikaciji za mape">
                     <a href="https://www.google.com/maps/search/?api=1&amp;query=Ul.+Marka+Miljanova+30%2C+81000+Podgorica%2C+Crna+Gora" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
@@ -713,17 +727,18 @@
                 <dd><a class="mono-link mono-link-accent" href="mailto:info@digitalsecurity.me">info@digitalsecurity.me</a></dd>
               </div>
               <div class="detail-row">
-                <dt>Radno vrijeme</dt>
-                <dd>Pon – Sub, 08:00 – 17:00</dd>
+                <dt data-i18n="contact.hoursLabel">Radno vrijeme</dt>
+                <dd data-i18n="contact.hoursValue">Pon – Sub, 08:00 – 17:00</dd>
               </div>
             </dl>
           </aside>
 
           <div class="form-card">
-            <h3 class="form-title">Pošaljite upit za tehničku konsultaciju</h3>
-            <p class="form-sub">Opišite objekat, vrstu opreme ili okvirnu zapreminu prostora (m³) — odgovaramo u najkraćem roku.</p>
+            <h3 class="form-title" data-i18n="form.title">Pošaljite upit za tehničku konsultaciju</h3>
+            <p class="form-sub" data-i18n="form.sub">Opišite objekat, vrstu opreme ili okvirnu zapreminu prostora (m³) — odgovaramo u najkraćem roku.</p>
 
             <form id="contact-form" action="contact.php" method="POST" novalidate>
+              <input type="hidden" name="lang" id="form-lang" value="cnr" />
               <!-- Anti-spam honeypot (hidden from real users) -->
               <div class="hp-field" aria-hidden="true">
                 <label for="website">Website</label>
@@ -732,26 +747,26 @@
 
               <div class="form-row-2">
                 <div class="form-field">
-                  <label for="ime">Ime i prezime <span class="req">*</span></label>
-                  <input type="text" id="ime" name="ime" required maxlength="100" autocomplete="name" placeholder="Marko Marković" />
+                  <label for="ime"><span data-i18n="form.nameLabel">Ime i prezime</span> <span class="req">*</span></label>
+                  <input type="text" id="ime" name="ime" required maxlength="100" autocomplete="name" placeholder="Marko Marković" data-i18n-placeholder="form.namePlaceholder" />
                 </div>
                 <div class="form-field">
-                  <label for="firma">Naziv firme / Sektor <span class="req">*</span></label>
-                  <input type="text" id="firma" name="firma" required maxlength="120" autocomplete="organization" placeholder="Naziv kompanije ili sektor" />
+                  <label for="firma"><span data-i18n="form.companyLabel">Naziv firme / Sektor</span> <span class="req">*</span></label>
+                  <input type="text" id="firma" name="firma" required maxlength="120" autocomplete="organization" placeholder="Naziv kompanije ili sektor" data-i18n-placeholder="form.companyPlaceholder" />
                 </div>
               </div>
 
               <div class="form-field">
-                <label for="email">Email adresa <span class="req">*</span></label>
-                <input type="email" id="email" name="email" required maxlength="140" autocomplete="email" placeholder="ime@kompanija.me" />
+                <label for="email"><span data-i18n="form.emailLabel">Email adresa</span> <span class="req">*</span></label>
+                <input type="email" id="email" name="email" required maxlength="140" autocomplete="email" placeholder="ime@kompanija.me" data-i18n-placeholder="form.emailPlaceholder" />
               </div>
 
               <div class="form-field">
-                <label for="poruka">Vaša poruka <span class="req">*</span></label>
-                <textarea id="poruka" name="poruka" rows="4" required maxlength="2000" placeholder="Opišite objekat, opremu ili zapreminu prostora koju želite zaštititi..."></textarea>
+                <label for="poruka"><span data-i18n="form.msgLabel">Vaša poruka</span> <span class="req">*</span></label>
+                <textarea id="poruka" name="poruka" rows="4" required maxlength="2000" placeholder="Opišite objekat, opremu ili zapreminu prostora koju želite zaštititi..." data-i18n-placeholder="form.msgPlaceholder"></textarea>
               </div>
 
-              <button class="btn btn-primary btn-block" type="submit" id="submit-btn">
+              <button class="btn btn-primary btn-block" type="submit" id="submit-btn" data-i18n="form.submit">
                 Pošaljite upit
               </button>
 
@@ -773,17 +788,17 @@
           <span class="footer-company">Digital Security d.o.o. Podgorica</span>
         </div>
         <nav class="footer-nav" aria-label="Footer navigacija">
-          <a href="#prednosti">Prednosti</a>
-          <a href="#tehnologija">Tehnologija</a>
-          <a href="#primjena">Primjena</a>
-          <a href="#princip-gasenja">Princip gašenja</a>
-          <a href="#video">Video</a>
-          <a href="#sertifikati">Sertifikati</a>
-          <a href="#kontakt">Kontakt</a>
+          <a href="#prednosti" data-i18n="nav.advantages">Prednosti</a>
+          <a href="#tehnologija" data-i18n="nav.technology">Tehnologija</a>
+          <a href="#primjena" data-i18n="nav.applications">Primjena</a>
+          <a href="#princip-gasenja" data-i18n="nav.principle">Princip gašenja</a>
+          <a href="#video" data-i18n="nav.video">Video</a>
+          <a href="#sertifikati" data-i18n="nav.certs">Sertifikati</a>
+          <a href="#kontakt" data-i18n="nav.contact">Kontakt</a>
         </nav>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 Digital Security d.o.o. Podgorica. Ekskluzivni distributer FirePro® sistema za Crnu Goru.</p>
+        <p data-i18n="footer.copy">© 2026 Digital Security d.o.o. Podgorica. Ekskluzivni distributer FirePro® sistema za Crnu Goru.</p>
         <div class="footer-contact-links">
           <a href="tel:+38220601460">+382 20 601 460</a>
           <a href="mailto:info@digitalsecurity.me">info@digitalsecurity.me</a>
@@ -810,6 +825,6 @@
     </div>
   </div>
 
-  <script src="assets/js/main.js?v=3" defer></script>
+  <script src="assets/js/main.js?v=4" defer></script>
 </body>
 </html>
