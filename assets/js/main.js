@@ -253,4 +253,76 @@
       }
     });
   }
+
+  /* 7. Video Showcase Cinema Lightbox */
+  const videoModal = document.getElementById('video-modal');
+  const videoPlayer = document.getElementById('video-modal-player');
+  const videoStage = document.getElementById('video-modal-stage');
+  const videoModalTitle = document.getElementById('video-modal-title');
+  const videoModalTag = document.getElementById('video-modal-tag');
+  const videoCloseBtn = document.getElementById('video-modal-close');
+  let lastVideoTrigger = null;
+
+  function openVideoModal(trigger) {
+    if (!videoModal || !videoPlayer || !videoStage) return;
+    const src = trigger.getAttribute('data-video-src');
+    const poster = trigger.getAttribute('data-video-poster') || '';
+    const title = trigger.getAttribute('data-video-title') || 'FirePro Video';
+    const tag = trigger.getAttribute('data-video-tag') || '';
+    const aspect = trigger.getAttribute('data-video-aspect') || '16-9';
+    if (!src) return;
+
+    lastVideoTrigger = trigger;
+    videoStage.className = 'video-modal-stage video-stage--' + aspect;
+    if (videoModalTitle) videoModalTitle.textContent = title;
+    if (videoModalTag) videoModalTag.textContent = tag;
+
+    videoPlayer.pause();
+    videoPlayer.poster = poster;
+    videoPlayer.src = src;
+    videoPlayer.load();
+
+    videoModal.hidden = false;
+    document.body.style.overflow = 'hidden';
+    if (videoCloseBtn) videoCloseBtn.focus();
+
+    const playPromise = videoPlayer.play();
+    if (playPromise && typeof playPromise.catch === 'function') {
+      playPromise.catch(() => {});
+    }
+  }
+
+  function closeVideoModal() {
+    if (!videoModal || videoModal.hidden) return;
+    if (videoPlayer) {
+      videoPlayer.pause();
+      videoPlayer.removeAttribute('src');
+      videoPlayer.load();
+    }
+    videoModal.hidden = true;
+    document.body.style.overflow = '';
+    if (lastVideoTrigger && typeof lastVideoTrigger.focus === 'function') {
+      lastVideoTrigger.focus();
+    }
+  }
+
+  document.querySelectorAll('[data-video-src]').forEach((btn) => {
+    btn.addEventListener('click', () => openVideoModal(btn));
+  });
+
+  if (videoCloseBtn) {
+    videoCloseBtn.addEventListener('click', closeVideoModal);
+  }
+
+  if (videoModal) {
+    videoModal.addEventListener('click', (e) => {
+      if (e.target === videoModal) closeVideoModal();
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && videoModal && !videoModal.hidden) {
+      closeVideoModal();
+    }
+  });
 })();
