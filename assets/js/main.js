@@ -156,7 +156,7 @@
       'contact.addressLabel': 'Adresa',
       'contact.addressValue': 'Ul. Marka Miljanova 30, 81000 Podgorica, Crna Gora',
       'contact.hoursLabel': 'Radno vrijeme',
-      'contact.hoursValue': 'Pon – Sub, 08:00 – 17:00',
+      'contact.hoursValue': 'Pon-petak 08 do 16 h',
       'form.title': 'Pošaljite upit za tehničku konsultaciju',
       'form.sub':
         'Opišite objekat, vrstu opreme ili okvirnu zapreminu prostora (m³) — odgovaramo u najkraćem roku.',
@@ -359,7 +359,7 @@
       'contact.addressLabel': 'Address',
       'contact.addressValue': '30 Marka Miljanova St., 81000 Podgorica, Montenegro',
       'contact.hoursLabel': 'Working Hours',
-      'contact.hoursValue': 'Mon – Sat, 08:00 – 17:00',
+      'contact.hoursValue': 'Mon – Fri, 08:00 – 16:00',
       'form.title': 'Request a Technical Consultation',
       'form.sub':
         'Describe your facility, equipment type, or approximate room volume (m³) — we respond promptly.',
